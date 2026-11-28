@@ -1,0 +1,14 @@
+# Core data handling and image processing
+numpy
+pandas
+opencv-python
+Pillow
+
+# CLIP and Hugging Face model support
+torch
+transformers
+scikit-learn
+
+# User interface
+streamlit
+plotly
